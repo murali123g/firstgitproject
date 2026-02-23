@@ -1,28 +1,90 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>Murali's Tutorial</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f9;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
             text-align: center;
-            padding-top: 100px;
         }
-        h1 {
-            color: #2c3e50;
+
+        .container {
+            padding: 100px 20px;
         }
+
+        /* Logo Style Text */
+        .logo-text {
+            font-size: 48px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            background: linear-gradient(45deg, #00c6ff, #0072ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 18px;
+            opacity: 0.8;
+            margin-bottom: 40px;
+        }
+
         p {
-            font-size: 20px;
-            color: #555;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #ff9800;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #e68900;
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 80px;
+            font-size: 14px;
+            opacity: 0.7;
         }
     </style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Tutorial</h1>
-    <p>Hello, I am <strong>Murali</strong>.</p>
-    <p>Thank you for visiting my tutorial page!</p>
-    >p>Feel free to explore and learn new things.<a href="www.html.com">login to this page </a></p>
+    <div class="container">
+
+        <!-- Text Logo -->
+        <div class="logo-text">MURALI</div>
+        <div class="tagline">DevOps | Cloud | Automation</div>
+
+        <h1>Welcome to My Tutorial 🚀</h1>
+
+        <p>Learn, Build, Automate and Grow with Me.</p>
+
+        <a href="https://www.html.com" class="btn" target="_blank">
+            Login to this page
+        </a>
+
+        <footer>
+            © 2026 Murali | DevOps Journey
+        </footer>
+
+    </div>
+
 </body>
 </html>
